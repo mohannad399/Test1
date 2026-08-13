@@ -1,0 +1,29 @@
+{
+  "id": "b884515e-1519-4689-bb08-882e7487066e",
+  "name": "Item Quantity by Location API",
+  "publisher": "Priority Bicycles",
+  "version": "1.0.0.0",
+  "brief": "Custom API exposing items and their current on-hand quantity per location.",
+  "description": "Provides read-only APIs for Dynamics 365 Business Central that return the list of items together with the current inventory quantity for each location.",
+  "privacyStatement": "",
+  "EULA": "",
+  "help": "",
+  "url": "",
+  "logo": "",
+  "dependencies": [],
+  "screenshots": [],
+  "platform": "24.0.0.0",
+  "application": "24.0.0.0",
+  "idRanges": [
+    {
+      "from": 50100,
+      "to": 50149
+    }
+  ],
+  "contextSensitiveHelpUrl": "",
+  "showMyCode": true,
+  "runtime": "13.0",
+  "features": [
+    "NoImplicitWith"
+  ]
+}
